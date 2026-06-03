@@ -1,0 +1,13 @@
+# Stable Windows CPU stack for Smart Parking LPR.
+# Torch is installed separately by the batch scripts from the PyTorch CPU wheel index.
+# PaddlePaddle is pinned below 3.3.x because 3.3.x can crash CPU PaddleOCR/oneDNN.
+# NumPy 2.x can break torch/paddle Windows native wheels (_ARRAY_API not found).
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow>=10.3.0
+requests>=2.31.0
+pyserial==3.5
+paho-mqtt==2.1.0
+ultralytics==8.2.28
+paddleocr==3.6.0
+paddlepaddle==3.2.2
